@@ -57,7 +57,7 @@ The system is designed **local-first** using Ollama + Qwen vision-language model
 └──────────────────────────────────────────────────────────────────┘
                          │
 ┌────────────────────────▼─────────────────────────────────────────┐
-│  Ollama (local)   →  qwen3-vl:8b         (vision)                │
+│  Ollama (local)   →  qwen2.5vl:3b         (vision)                │
 │                   →  qwen2.5:7b-instruct (text)                  │
 │  Tesseract 5      →  eng + ara traineddata (OCR fallback)        │
 └──────────────────────────────────────────────────────────────────┘
@@ -73,7 +73,7 @@ The system uses a **pluggable provider architecture**. Every pipeline can switch
 
 | Component | Model | Purpose |
 |---|---|---|
-| **Vision LLM** | `qwen3-vl:8b` (via Ollama) | Reads plate images, Mulkiya scans, document photos |
+| **Vision LLM** | `qwen2.5vl:3b` (via Ollama) | Reads plate images, Mulkiya scans, document photos |
 | **Text LLM** | `qwen2.5:7b-instruct` (via Ollama) | Structures OCR text into JSON |
 | **OCR** | Tesseract 5 (`eng` + `ara`) | Fast text extraction (2–5s vs 60–240s for vision LLM) |
 
@@ -92,7 +92,7 @@ The system uses a **pluggable provider architecture**. Every pipeline can switch
 - **Latency control** — tunable to your hardware
 - **Cloud is optional** — switch on demand for accuracy-critical batches
 
-### Why qwen3-vl:8b?
+### Why qwen2.5vl:3b?
 
 - Best open-weight vision model available in Ollama for Arabic + English
 - Handles mixed-script plates and Mulkiya layouts naturally
@@ -245,7 +245,7 @@ files: <file1>, <file2>, ...
         "codeAr": 0.88,
         "number": 0.96
       },
-      "provider": "ollama:qwen3-vl:8b",
+      "provider": "ollama:qwen2.5vl:3b",
       "durationMs": 3410,
       "extractedAt": "2026-12-05T10:22:35Z"
     },
@@ -266,7 +266,7 @@ files: <file1>, <file2>, ...
         "registrationDate": "2025-08-15",
         "expiryDate": "2026-08-14"
       },
-      "provider": "ollama:qwen3-vl:8b",
+      "provider": "ollama:qwen2.5vl:3b",
       "durationMs": 5210
     }
   ]
@@ -396,7 +396,7 @@ All provider toggling happens in **`src/UaeDocs.Api/appsettings.json`**. No code
     "Providers": {
       "ollama": {
         "Endpoint": "http://localhost:11434",
-        "VisionModel": "qwen3-vl:8b",
+        "VisionModel": "qwen2.5vl:3b",
         "TextModel": "qwen2.5:7b-instruct",
         "TimeoutSeconds": 120
       },
@@ -434,7 +434,7 @@ All provider toggling happens in **`src/UaeDocs.Api/appsettings.json`**. No code
 git clone https://github.com/<your-user>/UAE-Vehicle-NumberPlate-&-Mulkya-Recognition-AI.git
 cd UAE-Vehicle-NumberPlate-&-Mulkya-Recognition-AI
 
-ollama pull qwen3-vl:8b
+ollama pull qwen2.5vl:3b
 ollama pull qwen2.5:7b-instruct
 ```
 
