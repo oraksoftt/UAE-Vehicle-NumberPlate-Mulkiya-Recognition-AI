@@ -5,6 +5,11 @@
 > On-premises AI agent that reads UAE vehicle number plates and Mulkiya (vehicle registration cards), returning validated structured JSON — fully local, no cloud required.
 
 ---
+<h2 align="center">Application Dashboard</h2>
+
+<p align="center">
+  <img src="dashboard.png" width="100%" />
+</p>
 
 ## 📌 Overview
 
