@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UaeDocs.Api/UaeDocs.Api.csproj" />
+    <Project Path="src/UaeDocs.Core/UaeDocs.Core.csproj" />
+    <Project Path="src/UaeDocs.Persistence/UaeDocs.Persistence.csproj" />
+  </Folder>
+</Solution>
