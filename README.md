@@ -368,14 +368,7 @@ CREATE TABLE dbo.Corrections (
     CreatedAt      DATETIME2        NOT NULL DEFAULT SYSUTCDATETIME()
 );
 
-CREATE TABLE dbo.AuditTrail (
-    Id            BIGINT IDENTITY PRIMARY KEY,
-    ExtractionId  UNIQUEIDENTIFIER NULL,
-    Step          NVARCHAR(100)    NOT NULL,
-    Payload       NVARCHAR(MAX)    NULL,
-    DurationMs    BIGINT           NULL,
-    CreatedAt     DATETIME2        NOT NULL DEFAULT SYSUTCDATETIME()
-);
+ 
 ```
 
 Full DDL with indexes: [`db/001_init.sql`](db/001_init.sql)
@@ -545,7 +538,7 @@ Each field gets a confidence score. Aggregate confidence < 0.85 flags the record
 
 ## 📜 License
 
-MIT License — see [LICENSE](LICENSE).
+Free
 
 ---
 
