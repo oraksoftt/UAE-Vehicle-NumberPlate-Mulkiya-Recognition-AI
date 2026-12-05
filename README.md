@@ -8,7 +8,7 @@
 <h2 align="center">Application Dashboard</h2>
 
 <p align="center">
-  <img src="[dashboard.png](https://raw.githubusercontent.com/oraksoftt/UAE-Vehicle-NumberPlate-Mulkiya-Recognition-AI/refs/heads/main/dashboard.jpg)" width="100%" />
+  <img src="(https://raw.githubusercontent.com/oraksoftt/UAE-Vehicle-NumberPlate-Mulkiya-Recognition-AI/refs/heads/main/dashboard.jpg)" width="100%" />
 </p>
 
 ## 📌 Overview
